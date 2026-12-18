@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack | Desktop & Web | Estudante de Análise e Desenvolvimento de Sistemas**
 
-Construo aplicações completas — de interfaces e PWAs a sistemas desktop, APIs e ferramentas de produtividade. Hoje, meu foco combina **React, TypeScript, Rust, Tauri, C# e Python**, com interesse especial em ferramentas de IA e automação.
+Construo aplicações completas — de interfaces e PWAs a sistemas desktop, APIs e ferramentas de produtividade. Meu foco combina **React, TypeScript, Rust, Tauri, C#, Python e JavaScript**, com interesse especial em ferramentas de IA e automação.
 
 ## O que eu faço
 
